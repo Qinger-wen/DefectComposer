@@ -17,7 +17,7 @@
 
   <main class="shell">
     <section class="intro" aria-label="Overview">
-      <p>This page presents more quantitative and qualitative results from DefectComposer.</p>
+      <p>This page presents supplementary implementation details, quantitative comparisons, ablation studies, and additional qualitative results for DefectComposer.</p>
     </section>
 
     <section id="implementation" class="result-section">
@@ -128,9 +128,14 @@
       </div>
     </section>
 
+
     <section id="ablation" class="result-section">
       <div class="section-label">Ablation</div>
+
+      <h3 class="subsection-label">Ablation of Loss Functions</h3>
+
       <div class="table-card">
+    
         <div class="table-scroll" tabindex="0" role="region" aria-label="Loss ablation results; scroll horizontally on small screens">
           <table class="data-table ablation-table">
             <caption><span>Table 3.</span> Ablation Study on MVTec of the Proposed Spatially Enhanced Loss (ℒ<sub>spa</sub>) and Mask-Attention Loss (ℒ<sub>m</sub>) on Defect Localization Performance.</caption>
@@ -160,11 +165,12 @@
         </div>
       </div>
 
+      <h3 class="subsection-label">Ablation of DE-Dis Consistency</h3>
       <figure class="figure-card">
         <img src="assets/bg_11.png"
              alt="DE-Dis consistency ablation study"
              loading="lazy"
-             style="width:80%; height:auto; display:block;">
+             style="width:80%; height:auto; display:block; margin:0 auto;">
 
         <figcaption>
           <span>Figure 1.</span>
