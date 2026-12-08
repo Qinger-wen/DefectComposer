@@ -69,7 +69,7 @@
       <div class="table-card">
         <div class="table-scroll" tabindex="0" role="region" aria-label="Image-level defect detection results; scroll horizontally on small screens">
           <table class="data-table wide-table">
-            <caption><span>Table 1.</span> Comparison of Image-Level Defect Detection Performance (AUC, AP, F1-max).</caption>
+            <caption><span>Table S1.</span> Comparison of Image-Level Defect Detection Performance (AUC, AP, F1-max).</caption>
             <thead>
               <tr>
                 <th rowspan="2" scope="col">Category</th>
@@ -107,7 +107,7 @@
       <div class="table-card">
         <div class="table-scroll" tabindex="0" role="region" aria-label="Classification results; scroll horizontally on small screens">
           <table class="data-table">
-            <caption><span>Table 2.</span> Comparison of Classification Performance on MVTec (Accuracy).</caption>
+            <caption><span>Table S2.</span> Comparison of Classification Performance on MVTec (Accuracy).</caption>
             <thead>
               <tr><th scope="col">Category</th><th scope="col">Crop-Paste</th><th scope="col">DFMGAN</th><th scope="col">AnoDiff</th><th scope="col">DefectDiffu</th><th scope="col">DualAnoDiff</th><th scope="col" class="ours-head">Ours</th></tr>
             </thead>
@@ -143,7 +143,7 @@
     
         <div class="table-scroll" tabindex="0" role="region" aria-label="Loss ablation results; scroll horizontally on small screens">
           <table class="data-table ablation-table">
-            <caption><span>Table 3.</span> Ablation Study on MVTec of the Proposed Spatially Enhanced Loss (ℒ<sub>spa</sub>) and Mask-Attention Loss (ℒ<sub>m</sub>) on Defect Localization Performance.</caption>
+            <caption><span>Table S3.</span> Ablation Study on MVTec of the Proposed Spatially Enhanced Loss (ℒ<sub>spa</sub>) and Mask-Attention Loss (ℒ<sub>m</sub>) on Defect Localization Performance.</caption>
             <thead>
               <tr><th rowspan="2" scope="col">Category</th><th colspan="3" scope="colgroup" class="ours-head">Ours</th><th colspan="3" scope="colgroup">w/o ℒ<sub>spa</sub></th><th colspan="3" scope="colgroup">w/o ℒ<sub>m</sub></th></tr>
               <tr class="metric-row"><th class="ours">AUC</th><th class="ours">AP</th><th class="ours">F1-max</th><th>AUC</th><th>AP</th><th>F1-max</th><th>AUC</th><th>AP</th><th>F1-max</th></tr>
@@ -178,8 +178,9 @@
              style="width:80%; height:auto; display:block; margin:0 auto;">
 
         <figcaption>
-          <span>Figure 1.</span>
-          DE-Dis Consistency Ablation Study. We visualize the spatial coordinates of generated defects.
+          <span>Figure S1.</span>
+          DE-Dis Consistency Ablation Study. We visualize the spatial coordinates of real and generated defects for two representative defect types (capsule-scratch and carpet-hole). 
+          Yellow stars denote real defects from MVTec, while red and blue dots represent generated defects without and with DE-Dis consistency, respectively. 
           Compared with the variant without DE-Dis consistency, our method generates defects with spatial
           distributions that closely match the ground truth (MVTec), demonstrating the effectiveness of
           the proposed DE-Dis consistency.
@@ -193,19 +194,19 @@
         <div class="figure-crop crop-mvtec">
           <img src="assets/figure-1-mvtec.png" alt="Generated examples for wood, capsule, transistor, hazelnut, leather, pill, zipper, and tile categories in MVTec" loading="lazy">
         </div>
-        <figcaption><span>Figure 2.</span> More generated results for various product and defect types in the MVTec dataset. The reference represents a real normal image.</figcaption>
+        <figcaption><span>Figure S2.</span> More generated results for various product and defect types in the MVTec dataset. The reference represents a real normal image.</figcaption>
       </figure>
       <figure class="figure-card">
         <div class="figure-crop crop-visa">
           <img src="assets/figure-2-visa.png" alt="Generated examples for candle, macaroni, PCB, cashew, fryum, and pipe fryum categories in VisA" loading="lazy">
         </div>
-        <figcaption><span>Figure 3.</span> More generated results for various product and defect types in the VisA dataset.</figcaption>
+        <figcaption><span>Figure S3.</span> More generated results for various product and defect types in the VisA dataset.</figcaption>
       </figure>
       <figure class="figure-card">
         <div class="figure-crop crop-fssd-mtd">
           <img src="assets/figure-3-fssd-mtd.png" alt="Generated results on the FSSD-12 and MTD datasets" loading="lazy">
         </div>
-        <figcaption><span>Figure 4.</span> More generated results on the FSSD-12 dataset (top) and the MTD dataset (bottom).</figcaption>
+        <figcaption><span>Figure S4.</span> More generated results on the FSSD-12 dataset (top) and the MTD dataset (bottom).</figcaption>
       </figure>
     </section>
   </main>
