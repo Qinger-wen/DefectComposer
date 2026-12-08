@@ -20,6 +20,45 @@
       <p>This page presents more quantitative and qualitative results from DefectComposer.</p>
     </section>
 
+    <section id="implementation" class="result-section">
+     <div class="section-label">Implementation Details</div>
+
+     <div class="table-card" style="padding:24px; line-height:1.8;">
+
+       <p>
+      The numbers of layers in the background, defect, and fusion
+      blocks are set to <i>N</i> = 10, <i>M</i> = 10, and
+      <i>K</i> = 8, respectively. The consistency embeddings
+      <i>e</i><sub>b</sub>, <i>e</i><sub>d</sub>, and
+      <i>e</i><sub>f</sub> are injected into each layer of the
+      background, defect, and fusion blocks, respectively.
+      The spatial embedding <i>e</i><sub>s</sub> is injected into
+      the 3rd, 5th, and 7th layers of the defect block.
+      All layers are initialized with the DiT-XL/2 model
+      pre-trained on ImageNet at a resolution of 256 × 256.
+      The network is optimized using the AdamW optimizer with
+      a learning rate of 1 × 10<sup>−5</sup> and a weight decay
+      of 1 × 10<sup>−8</sup>.
+       </p>
+
+       <p>
+      For the calculation of the intensity coefficient
+      α<sub>r</sub>, the scaling factors <i>c</i><sub>0</sub>
+      and <i>c</i><sub>1</sub> and the normalization constant
+      <i>N</i><sub>max</sub> are set to 0.3, 0.7, and 5,
+      respectively. The attention scaling factor η is set
+      to 1.0, and the mask supervision weight λ is set to 0.3.
+      To model BG-DE consistency, we unify the naming of
+      similar defect types in the MVTec AD dataset.
+      For example, <i>oil</i> and <i>glue</i> are grouped
+      under the category <i>liquid</i>.
+      For each defect type, we generate 1,000 image–mask
+      pairs to support downstream defect inspection tasks.
+       </p>
+
+     </div>
+    </section>
+    
     <section id="detection" class="result-section">
       <div class="section-label">Detection</div>
       <div class="table-card">
